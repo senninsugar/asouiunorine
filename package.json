@@ -1,0 +1,18 @@
+{
+  "name": "advanced-proxy-server",
+  "version": "1.0.0",
+  "description": "Full-Featured Web Proxy with Content Rewriting & Security",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "proxy",
+    "rewriter",
+    "node"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}
